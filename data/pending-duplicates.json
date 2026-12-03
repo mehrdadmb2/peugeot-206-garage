@@ -1,5 +1,27 @@
 {
   "schemaVersion": 1,
-  "items": {},
-  "updatedAt": "2026-11-20T15:31:00+03:30"
+  "items": {
+    "9a378bdc": {
+      "kind": "message",
+      "text": "/km 432576",
+      "message": {
+        "date": 1796289960,
+        "message_id": 514,
+        "text": "/km 432576",
+        "from": {
+          "id": 381200758
+        },
+        "chat": {
+          "id": 381200758
+        }
+      },
+      "existingEventIds": [
+        "6c24dc97-39bc-4b0a-baf7-06d1ddadfa19"
+      ],
+      "token": "9a378bdc",
+      "createdAt": "2026-12-03T12:56:00+03:30",
+      "expiresAt": 1796376363313
+    }
+  },
+  "updatedAt": "2026-12-03T12:56:00+03:30"
 }
