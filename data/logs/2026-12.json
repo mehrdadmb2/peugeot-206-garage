@@ -295,9 +295,20 @@
       "description": "سوخت گیری 28.53 لیتر قیمت=42810 هزارتومان کیلومتر=432560",
       "actor": "من",
       "note": "",
-      "updatedAt": null,
-      "revision": 1,
-      "editHistory": [],
+      "updatedAt": "2026-12-03T12:54:00+03:30",
+      "revision": 2,
+      "editHistory": [
+        {
+          "at": "2026-12-03T12:54:00+03:30",
+          "by": "telegram",
+          "before": {
+            "costRial": 428100000
+          },
+          "after": {
+            "costRial": 428100
+          }
+        }
+      ],
       "createdAt": "2026-12-03T09:24:10.399Z",
       "occurredAt": "2026-12-03T12:53:00+03:30",
       "date": "2026-12-03",
@@ -306,7 +317,7 @@
       "odometerKm": 432560,
       "distanceKm": null,
       "liters": 28.53,
-      "costRial": 428100000,
+      "costRial": 428100,
       "serviceKey": null,
       "serviceLabel": null,
       "serviceCatalogKey": null,
