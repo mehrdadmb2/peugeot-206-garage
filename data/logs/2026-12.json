@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "month": "2026-12",
-  "updatedAt": "2026-12-09T21:25:00+03:30",
+  "updatedAt": "2026-12-09T21:27:00+03:30",
   "events": [
     {
       "id": "583fa294-049d-4834-8e41-b08435b1a994",
@@ -863,10 +863,21 @@
       "title": "ثبت کیلومترشمار",
       "description": "ثبت کیلومترشمار",
       "actor": "من",
-      "note": "",
-      "updatedAt": null,
-      "revision": 1,
-      "editHistory": [],
+      "note": "با عرفان",
+      "updatedAt": "2026-12-09T21:27:00+03:30",
+      "revision": 2,
+      "editHistory": [
+        {
+          "at": "2026-12-09T21:27:00+03:30",
+          "by": "telegram",
+          "before": {
+            "note": ""
+          },
+          "after": {
+            "note": "با عرفان"
+          }
+        }
+      ],
       "createdAt": "2026-12-09T17:55:10.280Z",
       "occurredAt": "2026-12-09T21:25:00+03:30",
       "date": "2026-12-09",
