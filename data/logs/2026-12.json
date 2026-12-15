@@ -1443,11 +1443,22 @@
       "type": "odometer",
       "title": "ثبت کیلومترشمار",
       "description": "ثبت کیلومترشمار",
-      "actor": "من",
+      "actor": "بابام",
       "note": "",
-      "updatedAt": null,
-      "revision": 1,
-      "editHistory": [],
+      "updatedAt": "2026-12-15T05:10:00+03:30",
+      "revision": 2,
+      "editHistory": [
+        {
+          "at": "2026-12-15T05:10:00+03:30",
+          "by": "telegram",
+          "before": {
+            "actor": "من"
+          },
+          "after": {
+            "actor": "بابام"
+          }
+        }
+      ],
       "createdAt": "2026-12-15T01:40:19.357Z",
       "occurredAt": "2026-12-15T05:10:00+03:30",
       "date": "2026-12-15",
