@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "month": "2026-12",
-  "updatedAt": "2026-12-24T00:08:00+03:30",
+  "updatedAt": "2026-12-24T00:34:00+03:30",
   "events": [
     {
       "id": "583fa294-049d-4834-8e41-b08435b1a994",
@@ -2666,10 +2666,21 @@
       "title": "ثبت کیلومترشمار",
       "description": "ثبت کیلومترشمار",
       "actor": "من",
-      "note": "",
-      "updatedAt": null,
-      "revision": 1,
-      "editHistory": [],
+      "note": "تولد علی",
+      "updatedAt": "2026-12-24T00:34:00+03:30",
+      "revision": 2,
+      "editHistory": [
+        {
+          "at": "2026-12-24T00:34:00+03:30",
+          "by": "telegram",
+          "before": {
+            "note": ""
+          },
+          "after": {
+            "note": "تولد علی"
+          }
+        }
+      ],
       "createdAt": "2026-12-23T20:38:40.487Z",
       "occurredAt": "2026-12-24T00:08:00+03:30",
       "date": "2026-12-24",
