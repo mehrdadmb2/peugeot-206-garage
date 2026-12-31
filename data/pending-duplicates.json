@@ -1,27 +1,5 @@
 {
   "schemaVersion": 1,
-  "items": {
-    "4206fe55": {
-      "kind": "message",
-      "text": "/km 433328",
-      "message": {
-        "date": 1798718259,
-        "message_id": 664,
-        "text": "/km 433328",
-        "from": {
-          "id": 381200758
-        },
-        "chat": {
-          "id": 381200758
-        }
-      },
-      "existingEventIds": [
-        "deb8ebd3-71f2-463f-8684-d60f0231c4ea"
-      ],
-      "token": "4206fe55",
-      "createdAt": "2026-12-31T15:27:00+03:30",
-      "expiresAt": 1798804663107
-    }
-  },
+  "items": {},
   "updatedAt": "2026-12-31T15:27:00+03:30"
 }
