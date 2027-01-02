@@ -1,18 +1,29 @@
 {
   "schemaVersion": 1,
   "month": "2027-01",
-  "updatedAt": "2027-01-02T10:07:00+03:30",
+  "updatedAt": "2027-01-02T10:09:00+03:30",
   "events": [
     {
       "id": "8b560210-7fe1-45f5-89d5-6deaf45b457a",
       "type": "odometer",
       "title": "ثبت کیلومترشمار",
       "description": "ثبت کیلومترشمار",
-      "actor": "من",
+      "actor": "بابام",
       "note": "",
-      "updatedAt": null,
-      "revision": 1,
-      "editHistory": [],
+      "updatedAt": "2027-01-02T10:09:00+03:30",
+      "revision": 2,
+      "editHistory": [
+        {
+          "at": "2027-01-02T10:09:00+03:30",
+          "by": "telegram",
+          "before": {
+            "actor": "من"
+          },
+          "after": {
+            "actor": "بابام"
+          }
+        }
+      ],
       "createdAt": "2027-01-02T06:37:39.180Z",
       "occurredAt": "2027-01-02T10:07:00+03:30",
       "date": "2027-01-02",
